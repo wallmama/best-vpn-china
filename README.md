@@ -12,7 +12,13 @@
 `列表可能随时变化，可以收藏本帖，保持关注。`
 
 不要期望单个工具能保证100%连通率，至少每年敏感时期绝对是做不到的。如果你追求全年100%连通率，需要一个工具组合，我自己的组合是：
-[AstrillVPN - 基于VPN协议](https://indx.cc/astrillcn)） + [自建 - 较私密的加密代理](https://www.wallmama.com/best-vps-to-bypass-gfw/)，基本上前两者就可做到99.5%+的连通率。
+[AstrillVPN - 基于VPN协议](https://indx.cc/astrillcn) + [自建 - 较私密的加密代理](https://www.wallmama.com/best-vps-to-bypass-gfw/)，基本上前两者就可做到99.5%+的连通率。
+
+### 2026 在线技术文档与离线小工具（持续更新）
+
+- [2026 跨境网络代理协议与连接技术参考](https://wallmama.github.io/)（最新 2026 线路与架构总览）
+- [主流抗审查协议对比：VLESS Reality / Hysteria 2 / Trojan / AnyTLS](https://wallmama.github.io/protocols/)
+- [代理节点链接离线解析器（一键转 Clash Meta / Sing-box 配置）](https://wallmama.github.io/tools/uri-parser/)（纯浏览器本地运行，不上传节点）
 
 下面的不用看了。
 
